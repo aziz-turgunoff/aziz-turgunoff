@@ -17,7 +17,12 @@ Now: AI Automation Engineer at Home Alliance (remote), plus my own products.
 | [dramo-trailer](https://github.com/aziz-turgunoff/dramo-trailer) | AI trailer generator: branded multi-language promo trailers cut from full episodes, as a cached batch pipeline | Python, Flask, FFmpeg, TTS |
 | [yiaferbot](https://github.com/aziz-turgunoff/yiaferbot) | Telegram voting bot with deep links, 6-digit verification, subscription checks and admin controls | Python, PostgreSQL |
 
-More work (not all public): AI video translator with synced Uzbek dubbing, the Dramo short-drama streaming platform (dramo.club), a Uzcard/Humo payments API with SDKs, and the UzNavi Driver road-safety navigator, where I was the Android lead (Kotlin).
+More work (not all public): AI video translator with synced Uzbek dubbing, the Dramo short-drama streaming platform, a Uzcard/Humo payments API with SDKs, and the UzNavi Driver road-safety navigator, where I was the Android lead (Kotlin).
+
+Also from 2026 (not all public):
+
+- **Kadr Studio**, built with a partner: an AI video editor you control from a chat or by voice from Telegram. It edits the timeline and captions and renders the video, and has a desktop node app for Mac and Windows. Claude Code, Remotion, Whisper, MMS, ElevenLabs Scribe.
+- **Personal AI assistant & Company Brain**: the assistant works with mail, calendar, tasks and chats on commands from Telegram, with approvals enforced in code. Company Brain is a self-hosted hybrid search over files, chats, email and meetings, served to AI agents over MCP. TypeScript, Node.js, MCP.
 
 ## Stack
 
